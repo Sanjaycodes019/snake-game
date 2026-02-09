@@ -2,7 +2,7 @@
 
 A classic snake game built with HTML5 Canvas. Eat food, grow longer, avoid walls and yourself!
 
-🎮 **[Play Live](https://sanjaycodes019.github.io/snake-game/)**
+**[Play Live](https://sanjaycodes019.github.io/snake-game/)**
 
 ## Controls
 - **Arrow Keys** - Move snake
